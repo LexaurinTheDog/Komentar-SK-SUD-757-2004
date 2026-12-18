@@ -1,10 +1,12 @@
 # Komentár k zákonu č. 757/2004 Z. z., o súdoch
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 > **Téma kapitoly:** Tento komentár vykladá **Zákon o súdoch** — základný predpis upravujúci sústavu súdov Slovenskej republiky (okresné súdy, krajské súdy, Najvyšší súd, Najvyšší správny súd), organizáciu a vnútorné pomery súdov, rozvrh práce, senáty a samosudcov, správu súdov, ako aj postavenie a pôsobnosť predsedu súdu, sudcovskej rady a Súdnej rady Slovenskej republiky. Zákon nadobudol účinnosť 1. apríla 2005. Komentár sa venuje jeho hlavnému, samostatnému predmetu úpravy (Čl. I, § 1 – § 102a) — 134 paragrafových jednotiek; novelizačné články Čl. II a nasl., ktorými sa menia a dopĺňajú iné zákony, nie sú predmetom tohto komentára.
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **17. 8. 2026**). Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **17. 8. 2026**).
 
 ## Základné údaje
 
