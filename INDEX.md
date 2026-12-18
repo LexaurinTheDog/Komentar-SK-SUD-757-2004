@@ -1,5 +1,7 @@
 # INDEX — Komentár k zákonu č. 757/2004 Z. z., o súdoch
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 - [00-uvod.md](00-uvod.md) — Úvod, metóda, základné údaje
 - [01-chapter.md](01-chapter.md) — Základné ustanovenia, Sústava súdov, Okresné súdy, Krajské súdy, I.: predmet zákona a základné zásady výkonu súdnictva vrátane práva na zákonného sudcu, sústava a pôsobnosť jednotlivých článkov všeobecného a správneho súdnictva (okresné súdy, krajské súdy, správne súdy, Špecializovaný trestný súd, najvyšší súd, najvyšší správny súd), všeobecné ustanovenia o vnútornej organizácii súdu (plénum, súdne oddelenie), organizácia okresného a krajského súdu vrátane grémií a kolégií, organizácia najvyššieho súdu a najvyššieho správneho súdu vrátane ich kancelárií, Špecializovaný trestný súd a osobitné ustanovenia pre čas vojny a vojnového stavu a úvod do riadenia a správy súdov vrátane pôsobnosti predsedu súdu (§ 1 – § 35)
 - [02-chapter.md](02-chapter.md) — Najvyšší súd, Najvyšší správny súd, Organizácia a vnútorné pomery súdov, I.: ustanovovanie a odvolávanie predsedov a podpredsedov súdov vrátane osobitného režimu na najvyššom súde a najvyššom správnom súde, sudcovská samospráva (sudcovská rada, kolégium predsedov sudcovských rád), riadenie súdov prostredníctvom rozvrhu práce a náhodného prideľovania vecí, dohľad predsedu súdu nad chodom súdu a vnútorná revízia súdov ako nástroj kontroly kvality a plynulosti výkonu súdnictva (§ 36 – § 58a)
